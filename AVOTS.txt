@@ -1,0 +1,8 @@
+﻿Datu avots (CSV):
+https://raw.githubusercontent.com/datasciencedojo/datasets/master/titanic.csv
+
+Lejupielādēts: 2026-12-11
+
+Apraksts:
+Titanic pasažieru dati ar mērķi prognozēt, vai pasažieris izdzīvoja (Survived).
+
